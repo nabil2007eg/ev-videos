@@ -1,0 +1,146 @@
+[
+ {
+  "id": "yt-01",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "خلفية متحركة بأسماء الله الحسنى ومناظر طبيعية لشاشات سيارات BYD | EVm3Nabil",
+  "url": "https://www.youtube.com/watch?v=F47-NFR-tVY",
+  "thumb": "yt-01.jpg",
+  "also": {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@evm3nabil/video/7717812793432476949"
+  }
+ },
+ {
+  "id": "yt-02",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "تثبيت ADB بعد تحديث OTA لسيارات BYD باستخدام EvoDrive | شرح كامل",
+  "url": "https://www.youtube.com/watch?v=j4DfT59Uehg",
+  "thumb": "yt-02.jpg",
+  "also": {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@evm3nabil/video/7717811194958007573"
+  }
+ },
+ {
+  "id": "yt-03",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "حل مشكلة تحديث OTA متوقف عند 0% ومش بيكمل تحميل لسيارات BYD | الحل النهائي",
+  "url": "https://www.youtube.com/watch?v=FI49cPF7uWw",
+  "thumb": "yt-03.jpg"
+ },
+ {
+  "id": "yt-04",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "كيف تستخدم المفتاح المعدن وتغير بطارية مفتاح BYD الكهربائية بسهولة | خطوة بخطوة",
+  "url": "https://www.youtube.com/watch?v=Q5-uXnKGBek",
+  "thumb": "yt-04.jpg"
+ },
+ {
+  "id": "yt-05",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "ازاي تحول شاشة عربيتك BYD لشاشة ذكية تعمل بالأوامر الصوتية ؟ (Aroura Store + Gemini)",
+  "url": "https://www.youtube.com/watch?v=ndRJUxxLI1Q",
+  "thumb": "yt-05.jpg"
+ },
+ {
+  "id": "yt-06",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "🎯 سلسلة نصائح BYD الذهبية - الجزء الاول | مع نبيل في EV",
+  "url": "https://www.youtube.com/watch?v=cmL5m4YBXkQ",
+  "thumb": "yt-06.jpg"
+ },
+ {
+  "id": "yt-07",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "ازاي تخلي قيادة سيارتك BYD الكهربائية آمنة 100% في شوارع مصر؟! (إعدادات لازم تتغير)",
+  "url": "https://www.youtube.com/watch?v=SL3e3ZiuUy8",
+  "thumb": "yt-07.jpg"
+ },
+ {
+  "id": "yt-08",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "🎯 سلسلة نصائح BYD الذهبية - المقدمة | مع نبيل EV",
+  "url": "https://www.youtube.com/watch?v=bytLsfLn3DQ",
+  "thumb": "yt-08.jpg"
+ },
+ {
+  "id": "yt-09",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "ازاي انقل شاشة الموبايل الي شاشة العربية الكهرباء BYD",
+  "url": "https://www.youtube.com/watch?v=cX3zwM3ywDY",
+  "thumb": "yt-09.jpg"
+ },
+ {
+  "id": "yt-10",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "ازاي تخلي عربيتك الكهرباء تفكرك بمواعيد الصيانة",
+  "url": "https://www.youtube.com/watch?v=8EnVIliMdM8",
+  "thumb": "yt-10.jpg"
+ },
+ {
+  "id": "yt-11",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "طرق إضافة خلفيات متحركة لشاشة السيارة",
+  "url": "https://www.youtube.com/watch?v=nHgT3VbuhuI",
+  "thumb": "yt-11.jpg"
+ },
+ {
+  "id": "yt-12",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "صوت تزييق في BYD أثناء الحركة؟ اعرف الأماكن المحتملة | BYD Song L",
+  "url": "https://www.youtube.com/shorts/mcwKvPDkik0",
+  "thumb": "yt-12.jpg"
+ },
+ {
+  "id": "yt-13",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "صوت تزييق في BYD أثناء الحركة؟ اعرف الأماكن المحتملة | BYD Song L",
+  "url": "https://www.youtube.com/shorts/OkPZQmwRpy0",
+  "thumb": "yt-13.jpg"
+ },
+ {
+  "id": "yt-14",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "ابهر أصحابك باستخدام الأوامر الصوتية وانت سايق عربيتك الكهرباء  BYD",
+  "url": "https://www.youtube.com/shorts/_guQjCnkrZg",
+  "thumb": "yt-14.jpg"
+ },
+ {
+  "id": "yt-15",
+  "platform": "youtube",
+  "kind": "video",
+  "title": "ازاي تنزل Alexa على BYD الكهربائية وتخليها تتكلم معاك؟! (شرح خطوة بخطوة)",
+  "url": "https://www.youtube.com/shorts/VOQbBu0BSDE",
+  "thumb": "yt-15.jpg"
+ },
+ {
+  "id": "tt-03",
+  "platform": "tiktok",
+  "kind": "photo",
+  "title": "إزاي تتأكد إن ADB متفعّل في العربية",
+  "url": "https://www.tiktok.com/@evm3nabil/photo/7674743631932132629",
+  "thumb": "tt-03.jpg"
+ },
+ {
+  "id": "tt-04",
+  "platform": "tiktok",
+  "kind": "photo",
+  "title": "دور بطارية ١٢ فولت في العربية بشرح مبسط",
+  "url": "https://www.tiktok.com/@evm3nabil/photo/7674742544856567060",
+  "thumb": "tt-04.jpg"
+ }
+]
